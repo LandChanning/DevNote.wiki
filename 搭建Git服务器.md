@@ -135,4 +135,4 @@ Host hostname                 # hostname替换主机路径
 
 然后就可以愉快（MeiRiMeiYe）的coding啦！
 
-> 转载请注明出处：[搭建Git服务器](https://github.com/LandChanning/DevNote/wiki/搭建Git服务器)
+> 转载请注明出处：[搭建Git服务器](https://github.com/LandChanning/DevNote/wiki/%E6%90%AD%E5%BB%BAGit%E6%9C%8D%E5%8A%A1%E5%99%A8)
