@@ -1,4 +1,4 @@
-> 转载请注明出处：[Retrofit2文件上传](https://github.com/LandChanning/DevNote/blob/master/2016.07.11%EF%BC%9ARetrofit2%E6%96%87%E4%BB%B6%E4%B8%8A%E4%BC%A0.md)
+> 转载请注明出处：[Retrofit2文件上传](https://github.com/LandChanning/DevNote/wiki/Retrofit2%E6%96%87%E4%BB%B6%E4%B8%8A%E4%BC%A0)
 
 ## 前言
 
